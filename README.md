@@ -21,4 +21,7 @@ Left out:
 
 - What came back from Claude's tools.
 - Claude's thinking, and the app's summaries of it.
-- Names of other people, folder paths on Assaf's machine, and links and ids that lead to his files and chats. Each of these cuts is marked [removed].
+- Names of other people, folder paths on Assaf's machine, and links and ids that lead to his files and chats.
+- Suggestions the app put into a page Assaf copied.
+
+Each cut of those last two kinds is marked [removed].
