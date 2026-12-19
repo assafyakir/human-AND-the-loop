@@ -25,3 +25,6 @@ Left out:
 - Suggestions the app put into a page Assaf copied.
 
 Each cut of those last two kinds is marked [removed].
+
+Also, here's the pretzel: 🥨 
+Memento humilitatis. 
