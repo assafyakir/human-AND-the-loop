@@ -21,10 +21,11 @@ Left out:
 
 - What came back from Claude's tools.
 - Claude's thinking, and the app's summaries of it.
-- Names of other people, folder paths on Assaf's machine, and links and ids that lead to his files and chats.
+- Pictures and papers Assaf sent. A line in square brackets says what each one was, like [ct scan image].
+- Names of people in Assaf's life, folder paths on Assaf's machine, and links and ids that lead to his files and chats.
 - Suggestions the app put into a page Assaf copied.
 
-Each cut of those last two kinds is marked [removed].
+Each cut of those last two kinds is marked [removed]. Where a name is needed to follow the talk, a title stands in for it, like [the surgeon].
 
 Also, here's the pretzel: 🥨 
 Memento humilitatis. 
